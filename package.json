@@ -1,0 +1,13 @@
+{
+  "name": "zivex-secure-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure static site server with dealer auth",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "sql.js": "^1.12.0"
+  }
+}
